@@ -1,5 +1,3 @@
-# File: README.md
-
 # SMP Tracker
 
 A daily performance tracker for the Self-Made Protocol (SMP) fitness program.
